@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m">
+    <sys_m2m action="INSERT_OR_UPDATE">
+        <from_table>x_1840017_traning_student_s</from_table>
+        <m2m_from_field>x_1840017_traning_student_s</m2m_from_field>
+        <m2m_from_label>Deliveries</m2m_from_label>
+        <m2m_table>x_1840017_traning_m2m_x_1840017_tr_x_1840017_tr</m2m_table>
+        <m2m_to_field>x_1840017_traning_delivery</m2m_to_field>
+        <m2m_to_label>Student\'s</m2m_to_label>
+        <sys_class_name>sys_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 19:50:20</sys_created_on>
+        <sys_id>0a9f000a83ac7210a5a16750ceaad33d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1840017_traning_m2m_x_1840017_tr_x_1840017_tr</sys_name>
+        <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Traning">536463fd83a87210a5a16750ceaad311</sys_scope>
+        <sys_update_name>sys_m2m_0a9f000a83ac7210a5a16750ceaad33d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 19:50:20</sys_updated_on>
+        <to_table>x_1840017_traning_delivery</to_table>
+    </sys_m2m>
+</record_update>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_1840017_traning_students2" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="students2 - Default view" name="x_1840017_traning_students2" related_list="NULL" sys_domain="global" view="Default view">1484d88e83ac7210a5a16750ceaad350</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_1840017_traning_m2m_x_1840017_tr_x_1840017_tr2.x_1840017_traning_students2</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-13 20:09:57</sys_created_on>
+            <sys_id>5084d88e83ac7210a5a16750ceaad351</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-13 20:09:57</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>students2 - Default view</calculated_name>
+            <filter/>
+            <name>x_1840017_traning_students2</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-13 20:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1484d88e83ac7210a5a16750ceaad350</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>students2 - Default view</sys_name>
+            <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Traning">536463fd83a87210a5a16750ceaad311</sys_scope>
+            <sys_update_name>sys_ui_related_x_1840017_traning_students2_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-13 20:09:57</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>
