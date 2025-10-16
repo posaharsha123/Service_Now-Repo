@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="da03580e83ac7210a5a16750ceaad376" label="students2" max_length="40" name="x_1840017_traning_students2" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Email" max_length="40" name="email" type="string"/>
+    </element>
+</database>

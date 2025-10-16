@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="cmn_schedule_blackout">
+    <cmn_schedule_blackout action="INSERT_OR_UPDATE">
+        <applies_to>cmdb_ci_service</applies_to>
+        <cal_type/>
+        <calendar_name>BLOCKOUT SCHDULE</calendar_name>
+        <condition/>
+        <description/>
+        <document/>
+        <document_key/>
+        <is_legacy_schedule>true</is_legacy_schedule>
+        <label>BLOCKOUT SCHDULE</label>
+        <name>BLOCKOUT SCHDULE</name>
+        <parent/>
+        <plural_label/>
+        <read_only>false</read_only>
+        <source>cmdb_ci_service</source>
+        <sys_class_name>cmn_schedule_blackout</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 14:34:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1364ee328364b210a5a16750ceaad325</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>BLOCKOUT SCHDULE</sys_name>
+        <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Traning">536463fd83a87210a5a16750ceaad311</sys_scope>
+        <sys_update_name>cmn_schedule_blackout_1364ee328364b210a5a16750ceaad325</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 14:43:20</sys_updated_on>
+        <time_zone>US/Mountain</time_zone>
+        <type>blackout</type>
+    </cmn_schedule_blackout>
+</record_update>

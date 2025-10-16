@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e554b735832c7210a5a16750ceaad3ef" label="Delivery" max_length="40" name="x_1840017_traning_delivery" type="collection">
+        <element display="true" label="capability" max_length="32" name="capability" reference="x_1840017_traning_capabilty" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Assigned Traniner" max_length="32" name="assigned_traniner" reference="sys_user" reference_qual="javascript:'roles=x_1840017_traning.traniner^ORroles=admin'" type="reference" use_reference_qualifier="advanced"/>
+        <index name="index">
+            <element name="assigned_traniner"/>
+        </index>
+        <index name="index2">
+            <element name="capability"/>
+        </index>
+    </element>
+</database>

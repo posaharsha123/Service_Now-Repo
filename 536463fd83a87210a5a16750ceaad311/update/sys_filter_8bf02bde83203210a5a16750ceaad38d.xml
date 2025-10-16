@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_filter">
+    <sys_filter action="INSERT_OR_UPDATE">
+        <filter table="incident">sys_tags.cf8cdb5a83203210a5a16750ceaad39e=cf8cdb5a83203210a5a16750ceaad39e^EQ<item display_table="label" display_value="Training2" endquery="false" field="sys_tags.cf8cdb5a83203210a5a16750ceaad39e" goto="false" newquery="false" operator="=" or="false" value="cf8cdb5a83203210a5a16750ceaad39e"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <group/>
+        <last_used/>
+        <mobile>false</mobile>
+        <roles/>
+        <sys_class_name>sys_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-15 05:41:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8bf02bde83203210a5a16750ceaad38d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Traning_label_filter</sys_name>
+        <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Traning">536463fd83a87210a5a16750ceaad311</sys_scope>
+        <sys_update_name>sys_filter_8bf02bde83203210a5a16750ceaad38d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-15 05:41:51</sys_updated_on>
+        <table>incident</table>
+        <title>Traning_label_filter</title>
+        <user/>
+    </sys_filter>
+    <sys_translated_text action="delete_multiple" query="documentkey=8bf02bde83203210a5a16750ceaad38d"/>
+</record_update>

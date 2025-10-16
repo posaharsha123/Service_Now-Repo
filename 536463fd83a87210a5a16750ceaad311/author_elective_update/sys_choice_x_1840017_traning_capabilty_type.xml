@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-10-13 16:46:58</sys_created_on>
-            <sys_id>fa066b7183e87210a5a16750ceaad361</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>type</sys_name>
             <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2025-10-13 16:46:58</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>b6066b7183e87210a5a16750ceaad361</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-13 16:46:58</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2025-10-13 16:46:58</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>b2066b7183e87210a5a16750ceaad363</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-13 16:46:58</sys_updated_on>

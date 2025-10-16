@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="x_1840017_traning_new_field_1" label="AI Summary" language="en" table="incident">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>x_1840017_traning_new_field_1</element>
+            <help/>
+            <hint/>
+            <label>AI Summary</label>
+            <language>en</language>
+            <name>incident</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-15 04:05:43</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>AI Summary</sys_name>
+            <sys_package display_value="Traning" source="x_1840017_traning">536463fd83a87210a5a16750ceaad311</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Traning">536463fd83a87210a5a16750ceaad311</sys_scope>
+            <sys_update_name>sys_documentation_incident_x_1840017_traning_new_field_1_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-15 04:05:43</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

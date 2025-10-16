@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="hasLabels=true" db_object_id="fc25633183e87210a5a16750ceaad35c" label="Capabilty" max_length="40" name="x_1840017_traning_capabilty" type="collection">
+        <element choice="1" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="FullStack" sequence="1" value="fullstack"/>
+                <element inactive_on_update="false" label="COTS" sequence="0" value="cots"/>
+            </choice>
+        </element>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>
